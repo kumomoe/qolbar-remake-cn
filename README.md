@@ -1,3 +1,14 @@
+# QoLBar Remake
+
+> **致谢 / Credits**
+> 本项目基于原作者 **UnknownX7** 开发的 [UnknownX7/QoLBar](https://github.com/UnknownX7/QoLBar) 修改维护，非常感谢原作者的开源贡献与长期维护！
+>
+> 本分支（`qolbar-remake-cn`）主要增加了对国服 / 7.58hf1 前后版本宏特征码的双重兼容，避免因版本差异导致初始化失败与界面无法显示。
+>
+> 卫月自定义插件库链接：`https://raw.githubusercontent.com/kumomoe/plugins/main/repo.json`
+
+---
+
 # QoL Bar
 A [XIVLauncher](https://github.com/goatcorp/FFXIVQuickLauncher) plugin for creating custom menus for commands, similar to hotbars and macros.
 
