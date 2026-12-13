@@ -1,0 +1,31 @@
+[
+  {
+    "Author": "UnknownX (Remake by kumomoe)",
+    "Name": "QoLBar Remake",
+    "Punchline": "Customizable ImGui hotbars (CN / 7.58hf1+ compatible)",
+    "Description": "A plugin designed to provide a simple, customizable and always available interface for chat commands\nor other plugins to alleviate the need for using macros and hotbar space to achieve similar results.\n\nThe plugin should initially appear as a small box on the bottom center of the game window.",
+    "InternalName": "QoLBar",
+    "AssemblyVersion": "2.3.3.10",
+    "RepoUrl": "https://github.com/kumomoe/qolbar-remake-cn",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "UI",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1797143800",
+    "DownloadLinkInstall": "https://github.com/kumomoe/qolbar-remake-cn/releases/download/v2.3.3.10-remake/qolbar-remake.zip",
+    "DownloadLinkTesting": "https://github.com/kumomoe/qolbar-remake-cn/releases/download/v2.3.3.10-remake/qolbar-remake.zip",
+    "DownloadLinkUpdate": "https://github.com/kumomoe/qolbar-remake-cn/releases/download/v2.3.3.10-remake/qolbar-remake.zip",
+    "IconUrl": "https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/QoLBar/images/icon.png",
+    "ImageUrls": [],
+    "AcceptsFeedback": false
+  }
+]
